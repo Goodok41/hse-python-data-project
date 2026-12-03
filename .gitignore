@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project data & cache
+data/
+cosmetics-events/data/
+*.csv
+*.parquet
+
+# macOS
+.DS_Store
